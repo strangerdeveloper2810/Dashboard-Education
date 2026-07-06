@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Turborepo
+.turbo/
+
+# Build outputs
+dist/
+apps/web/dist/
+apps/api/bin/
+apps/api/server
+
+# Go
+*.exe
+*.test
+*.out
+coverage.out
+vendor/
+
+# Env (không commit secret)
+.env
+.env.local
+apps/api/.env
+
+# Angular
+.angular/
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/
